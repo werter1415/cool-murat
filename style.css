@@ -620,6 +620,7 @@ main {
 }
 
 .name-of-popular-movie-octors p {
+    font-size: calc(0.875vw + 10.2px);
     color: gold;
 }
 
@@ -629,6 +630,7 @@ main {
 }
 
 .Discuss-of-card-of-popular-octors h3 {
+    font-size: calc(0.875vw + 10.2px);
     color: #FFFFFF;    
 }
 
@@ -666,26 +668,22 @@ main {
 
 .place {
     color: gold;
-    font-size: calc(0.025vw + 13.2px);
+    font-size: calc(0.375vw + 6.8px);
 }
 
 .content-place h4 {
-    font-family: Qanelas;
-    font-weight: 700;
-    font-size: calc(0.03125vw + 14px);
+    font-size: calc(0.625vw + 8px);
     color: #FFFFFF;
 }
 
 .english-name {
-    font-family: Qanelas;
-    font-weight: 600;
     font-size: calc(0.05vw + 8.4px);
     color: gray;
 }
 
 .age {
     color: gold;
-    font-size: calc(0.025vw + 13.2px);
+    font-size: calc(0.375vw + 6.8px);
 }
 
 @media (max-width: 1220px) {
