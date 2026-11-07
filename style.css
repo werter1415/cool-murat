@@ -949,3 +949,72 @@ main {
     font-size: 11px;
     color: gold;
 }
+
+.Box-office-fees {
+    display: flex;
+    flex-direction: column;
+}
+
+.name-Box-office-fees {
+    display: flex;
+    flex-direction: row;
+    
+    align-items: center;
+}
+
+.title-Box-office-fees {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+}
+
+.title-Box-office-fees h2 {
+    color: #FFFFFF;
+    font-size: 60px;
+}
+
+.title-Box-office-fees span {
+    color: #FFFFFF;
+}
+
+.name-Box-office-fees nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.name-Box-office-fees nav ul li {
+    list-style: none;
+    color: #FFFFFF;
+}
+
+#splide3 .splide__list {
+    width: 975px;
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    align-items: center;
+}
+
+#splide3 .splide__slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#splide3 .splide__slide img {
+    width: 225px;
+    height: 350px;
+}
+
+#splide3 .slide-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#splide3 .slide-content h5 {
+    color: #FFFFFF;
+}
