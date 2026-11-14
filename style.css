@@ -409,7 +409,7 @@ main {
 }
 
 .likes-and-dislikes span {
-    color: #fff;
+
 }
 
 .likes-and-dislikes button {
@@ -951,30 +951,33 @@ main {
 }
 
 .Box-office-fees {
+    width: 100%;
     display: flex;
     flex-direction: column;
 }
 
 .name-Box-office-fees {
+    width: 100%;
     display: flex;
     flex-direction: row;
-    
+    justify-content: space-between;
     align-items: center;
 }
 
 .title-Box-office-fees {
     display: flex;
     flex-direction: row;
-    gap: 15px;
+    gap: 10px;
     align-items: center;
 }
 
 .title-Box-office-fees h2 {
     color: #FFFFFF;
-    font-size: 60px;
+    font-size: calc(2.8125vw + 11px);
 }
 
 .title-Box-office-fees span {
+    font-size: calc(0.3125vw + 14px);
     color: #FFFFFF;
 }
 
@@ -988,6 +991,26 @@ main {
 .name-Box-office-fees nav ul li {
     list-style: none;
     color: #FFFFFF;
+}
+
+@media (max-width: 1024px) {
+    .title-Box-office-fees {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .name-Box-office-fees {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .name-Box-office-fees img {
+        display: none;
+    }
 }
 
 #splide3 .splide__list {
@@ -1017,4 +1040,9 @@ main {
 
 #splide3 .slide-content h5 {
     color: #FFFFFF;
+}
+
+.money-for-movie {
+    font-size: calc(0.1875wv + 10.4px);
+    color: gray;
 }
