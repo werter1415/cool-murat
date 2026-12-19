@@ -23,5 +23,16 @@ document.addEventListener('DOMContentLoaded', function() {
         pagination: true,
         arrows: true
     }).mount();
+    new Splide('#splide3', {
+        type: 'loop',
+        breakpoints: {
+            1920: { perPage: 5 },
+            480: { perPage: 4 }
+        },
+        gap: 20,
+        perMove: 1,
+        pagination: true,
+        arrows: true,
+        autoheight: true,
+    }).mount();
 });
-

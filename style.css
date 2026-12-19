@@ -6,7 +6,7 @@
 
 body {
     background-size: 100%;
-    background: #1E2538;
+    background: #1B2133;
     background-image: url(./img/backgrount-img.png);
     background-repeat: no-repeat;
 }
@@ -141,8 +141,10 @@ main {
     margin: 25px calc(13.4375vw - 14px) 51px calc(13.375vw - 14px);
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 4
+    0px;
     align-items: center;
+    position: relative;
 }
 
 .now-a-days-in-the-cinema {
@@ -409,7 +411,7 @@ main {
 }
 
 .likes-and-dislikes span {
-
+    color: #fff;
 }
 
 .likes-and-dislikes button {
@@ -912,10 +914,11 @@ main {
     }
     
     .name-of-weiting-news {
+        height: 100%;
         position: absolute;
         top: 0;
         flex-direction: column;
-        gap: 280px;
+        gap: 87%;
     }
 }
 
@@ -1006,6 +1009,7 @@ main {
         display: flex;
         flex-direction: column;
         gap: 10px;
+        align-items: start;
     }
 
     .name-Box-office-fees img {
@@ -1013,36 +1017,235 @@ main {
     }
 }
 
+@media (max-width: 468px) {
+    .title-Box-office-fees {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+
+    .name-Box-office-fees nav ul {
+        display: none;
+    }
+}
+
+#splide3 .splide {
+    display: flex;
+    width: 100%;
+}
+#splide3 .splide__track {
+    width: 100%;
+    display: flex ;
+}
+
 #splide3 .splide__list {
-    width: 975px;
+    width: 100%;
     display: flex;
     flex-direction: row;
-    gap: 2px;
     align-items: center;
 }
 
-#splide3 .splide__slide {
+#splide3 .splide-inside {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
 }
 
-#splide3 .splide__slide img {
-    width: 225px;
-    height: 350px;
+#splide3 .splide-inside img {
+    width: 100%;
 }
 
-#splide3 .slide-content {
+#splide3 .slide-content-custom-class {
     display: flex;
     flex-direction: column;
     gap: 2px;
 }
 
-#splide3 .slide-content h5 {
+#splide3 .slide-content-custom-class h5 {
     color: #FFFFFF;
+    font-size: calc(0.3125vw + 12px);
 }
 
 .money-for-movie {
     font-size: calc(0.1875wv + 10.4px);
     color: gray;
+}
+
+.money-for-took {
+    font-size: calc(0.1875vw + 11.4px);
+    color: gold;
+}
+
+@media (max-width: 1024px) {
+    #splide3 .splide-inside {
+        flex-wrap: wrap;
+    }      
+}
+
+@media (max-width: 1024px) {
+    #splide3 .splide__list {
+        display: grid;
+        grid-template-columns: repeat(6,1fr);
+        gap: 10px;
+    }
+
+    #splide3 .splide__list {
+        display: grid;
+        grid-template-columns: repeat(6,1fr);
+        gap: 10px;
+    }
+}
+
+.registration {
+    padding-top: 10%;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-bottom: 10%;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #1D3AA0E5;
+    background-image: url(./img/many-films.png);
+    background-repeat: no-repeat;
+}
+
+.write-here {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.write-here h3 {
+    color: #fff;
+    font-size: calc(1.6875vw + 17.6px);
+}
+
+.write-here p {
+    color: #fff;
+    font-size: calc(0.5vw + 13.4px);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.sent {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.sent input {
+    width: 60%;
+    height: calc(0.5625vw + 60.2px);
+    border-radius: 10px;
+    border: 2px solid #FFFFFF;
+}
+
+.sent button {
+    width: calc(1.5625vw + 152px);
+    height: calc(0.5625vw + 60.2px);
+    border-radius: 10px;
+    border: 2px solid gold;
+    background-color: gold;
+}
+
+.argue {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.argue button{
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    border: 2px solid yellow;
+    background-color: yellow;
+}
+
+.argue span {
+    color: #FFFFFF;
+}
+
+.argue a {
+    color: yellow;
+}
+
+@media (max-width: 680px) {
+    .sent {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .sent input {
+        width: 100%;
+    }
+
+    .sent button {
+        width: 100%;
+    }
+}
+
+.end {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+.end nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+}
+
+.end nav ul li {
+    list-style: none;
+}
+
+.end nav ul li a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.end span {
+    color: gray;
+}
+
+.politication {
+    color: gray;
+}
+
+.Arrow-up {
+    position: absolute;
+    cursor: pointer;
+    top: 10%;
+    left: 93.5%;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: black;
+    border: 2px solid black;
+}
+
+@media (max-width: 680px) {
+    .end nav ul {
+        flex-direction: column;
+    }
 }
